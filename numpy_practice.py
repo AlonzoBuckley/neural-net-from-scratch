@@ -29,3 +29,7 @@ print(W)
 '''why: numpy performs the martix muliplication
 treating a  as a 3x1 vector and M as a 2x3 matrix, resulting in a 2x1 vector. 
 but the result is printed as a 1D array with shape (2,)'''
+
+# exercise 6: Print np.exp(0)
+# expected output: 1.0
+print(np.exp(0))
