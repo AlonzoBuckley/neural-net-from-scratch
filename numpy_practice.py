@@ -5,3 +5,7 @@ import numpy as np
 a = np.array([1, 2, 3])
 print(a.shape)
 
+#exercise 2: Print a * 2, then a + 10
+# expected output: [2 4 6] and [11 12 13]
+print(a * 2)
+print(a + 10)
