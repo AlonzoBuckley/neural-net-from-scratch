@@ -5,6 +5,10 @@ def sigmoid(x):
     # activation function: f(x) = 1/(1 + e^(-x))
     return 1/(1 + np.exp(-x))
 
+def mse_loss(y_true, y_pred):
+    # y_true and y_pred are numpy arrays of the same shape.
+    return ((y_true - y_pred) ** 2).mean()
+
 class Neuron:
     def __init__(self, weights, bias):
         self.weights = weights
@@ -46,11 +50,17 @@ class NeuralNetwork:
         
         return output_o1
 
-#testing the neural network
+#testing the mse_loss function
+y_true = np.array([1, 0, 0, 1])  # true labels
+y_pred = np.array([0, 0, 0, 0]) # predicted labels
+print(mse_loss(y_true, y_pred))  # expected output: 0.5
 
+'''
+#testing the neural network
 network = NeuralNetwork()
 x = np.array([2, 3])  # inputs
 print(network.feedforward(x))  # expected output: 0.721632560951842  
+'''
 
        
 
