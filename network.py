@@ -46,7 +46,11 @@ class NeuralNetwork:
         
         return output_o1
 
-   
+#testing the neural network
+
+network = NeuralNetwork()
+x = np.array([2, 3])  # inputs
+print(network.feedforward(x))  # expected output: 0.721632560951842  
 
        
 
