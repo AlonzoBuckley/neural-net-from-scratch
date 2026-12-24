@@ -34,7 +34,9 @@ class NeuralNetwork:
         self.h2 = Neuron(weights, bias)
 
         # output layer
-        self.o1 = Neuron(np.array([0, 0]), 0)
+        self.o1 = Neuron(weights, bias)
+
+    
 
    
 
