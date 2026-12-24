@@ -15,3 +15,8 @@ print(a + 10)
 # expected output: 32
 b = np.array([4,5,6])
 print(np.dot(a, b))
+
+#exercise 4: Make M with rows 1, 2, 3 and 4, 5, 6, and print its shape
+# expected output: (2, 3)
+M = np.array([[1,2,3], [4,5,6]])
+print(M.shape)
