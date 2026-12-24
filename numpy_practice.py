@@ -20,3 +20,12 @@ print(np.dot(a, b))
 # expected output: (2, 3)
 M = np.array([[1,2,3], [4,5,6]])
 print(M.shape)
+print(M)
+
+# exercise 5: Print M @ a and work out why
+# expected output: [14 32]
+W = M @ a
+print(W)
+'''why: numpy performs the martix muliplication
+treating a  as a 3x1 vector and M as a 2x3 matrix, resulting in a 2x1 vector. 
+but the result is printed as a 1D array with shape (2,)'''
