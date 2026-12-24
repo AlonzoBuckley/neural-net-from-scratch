@@ -15,5 +15,15 @@ class Neuron:
         total = np.dot(self.weights, inputs) + self.bias
         return sigmoid(total)
 
+#test case
+weights = np.array([0, 1])  # weights
+bias = 4  # bias
+n = Neuron(weights, bias)
+
+x = np.array([2, 3])  # inputs
+print(n.feedforward(x))  # expected output: 0.999088948805599
+
+
+
     
 
