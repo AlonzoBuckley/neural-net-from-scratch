@@ -9,3 +9,9 @@ print(a.shape)
 # expected output: [2 4 6] and [11 12 13]
 print(a * 2)
 print(a + 10)
+
+# exercise 3: Make b = 4, 5, 6. 
+# Find the dot product with a on paper, then use np.dot
+# expected output: 32
+b = np.array([4,5,6])
+print(np.dot(a, b))
