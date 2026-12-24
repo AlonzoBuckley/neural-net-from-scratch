@@ -36,7 +36,15 @@ class NeuralNetwork:
         # output layer
         self.o1 = Neuron(weights, bias)
 
-    
+    def feedforward(self, x):
+        # all neurons will use the Neuron class feedforward function
+        output_h1 = self.h1.feedforward(x)
+        output_h2 = self.h2.feedforward(x)
+
+        # the inputs of o1 are the outputs of h1 and h2
+        output_o1 = self.o1.feedforward(np.array([output_h1, output_h2]))
+        
+        return output_o1
 
    
 
