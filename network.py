@@ -15,13 +15,40 @@ class Neuron:
         total = np.dot(self.weights, inputs) + self.bias
         return sigmoid(total)
 
+class NeuralNetwork:
+    '''
+        A neural Network with:
+            2 inputs
+            a hidden layer with 2 neurons (h1, h2)
+            1 output neuron (o1)
+       Each neuron has the same weights and bias
+            w = [0, 1]
+            b = 0
+    '''
+    def __init__(self):
+        weights = np.array([0,1])
+        bias = 0
+
+        # hidden layer
+        self.h1 = Neuron(weights, bias)
+        self.h2 = Neuron(weights, bias)
+
+        # output layer
+        self.o1 = Neuron(np.array([0, 0]), 0)
+
+   
+
+       
+
+'''
 #test case
 weights = np.array([0, 1])  # weights
 bias = 4  # bias
 n = Neuron(weights, bias)
 
 x = np.array([2, 3])  # inputs
-print(n.feedforward(x))  # expected output: 0.999088948805599
+print(n.feedforward(x))  # expected output: 0.999088948805599 
+'''
 
 
 
