@@ -5,6 +5,7 @@ def sigmoid(x):
     # activation function: f(x) = 1/(1 + e^(-x))
     return 1/(1 + np.exp(-x))
 
+# creat our mean squared error loss function
 def mse_loss(y_true, y_pred):
     # y_true and y_pred are numpy arrays of the same shape.
     return ((y_true - y_pred) ** 2).mean()

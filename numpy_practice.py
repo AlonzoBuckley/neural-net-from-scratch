@@ -33,3 +33,11 @@ but the result is printed as a 1D array with shape (2,)'''
 # exercise 6: Print np.exp(0)
 # expected output: 1.0
 print(np.exp(0))
+
+
+#extra work with @
+c = np.array([1,2])
+print(c @ M)  # expected output: [9 12 15]
+# print(a @ M) # expected value error
+
+
