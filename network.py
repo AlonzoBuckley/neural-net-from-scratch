@@ -56,13 +56,22 @@ class NeuralNetwork:
         
         return output_o1
 
-#testing the mse_loss function
+'''
+# testing the mse_loss function
 y_true = np.array([1, 0, 0, 1])  # true labels
 y_pred = np.array([0, 0, 0, 0]) # predicted labels
 print(mse_loss(y_true, y_pred))  # expected output: 0.5
+'''
 
 '''
-#testing the neural network
+# testing the sigmoid_derivative function
+sigmoid_input = 0
+derivative_output = sigmoid_derivative(sigmoid_input)
+print(derivative_output)  # expected output: 0.25 
+'''
+
+'''
+# testing the neural network
 network = NeuralNetwork()
 x = np.array([2, 3])  # inputs
 print(network.feedforward(x))  # expected output: 0.721632560951842  
